@@ -27,7 +27,7 @@ DS_PhenoSwitch_2025:
   publisher: "Oxford University Press"
   published_url: "https://doi.org/10.1093/med/9780192867636.003.0004"
 
-AG_NotD_2025:
+AG_NotD_2026:
   title: "NotD: The network of the day"
   authors:
     - Abhay Gupta
@@ -41,3 +41,12 @@ AG_NotD_2025:
   pdf: "assets/docs/publications/NotD_The_network_of_the_day.pdf"
   volume: "46"
   issue: "2"
+
+AG_HetComms_2026:
+  title: "The interplay of network structure and correlated infectious traits in epidemic models"
+  authors:
+    - Abhay Gupta
+    - Nicholas W. Landry
+  year: 2026
+  venue: "arXiv"
+  preprint: "https://arxiv.org/abs/2605.12773"
